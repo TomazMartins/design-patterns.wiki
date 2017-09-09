@@ -11,6 +11,10 @@ You will find the wiki in two languages: portuguese and english.
 
 Below follow the list of the topics:
 
-1. Creational Patterns
-2. Structural Patterns
-3. Behavioral Patterns
+1. [Creational Patterns][creational-patterns]
+2. [Structural Patterns][structural-patterns]
+3. [Behavioral Patterns][behavioral-patterns]
+
+[creational-patterns]: https://github.com/TomazMartins/design-patterns/wiki/Creational-Patterns
+[structural-patterns]: https://github.com/TomazMartins/design-patterns/wiki/Structural-Patterns
+[behavioral-patterns]: https://github.com/TomazMartins/design-patterns/wiki/Behavioral-Patterns
