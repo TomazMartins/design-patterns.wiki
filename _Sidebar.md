@@ -1,8 +1,8 @@
 1. [Home][home]
 2. [Creational Patterns][creational-patterns]
-2.1 [Abstract Factory Pattern][abstract-factory-pattern]
-3. [Structural Patterns][structural-patterns]
-4. [Behavioral Patterns][behavioral-patterns]
+   1. [Abstract Factory Pattern][abstract-factory-pattern]
+4. [Structural Patterns][structural-patterns]
+5. [Behavioral Patterns][behavioral-patterns]
 
 [home]: https://github.com/TomazMartins/design-patterns/wiki
 [creational-patterns]: https://github.com/TomazMartins/design-patterns/wiki/Creational-Patterns
